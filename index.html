@@ -1,890 +1,533 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="no-js">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>DATAMOU - AI-Powered Data Insights for SMBs</title>
-    <meta name="description" content="Transform your business data into actionable insights with natural language. No technical skills required.">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Datamou — ask your business data why, in Uzbek, Russian or English</title>
+    <meta name="description" content="Datamou turns your sales, expenses and stock data into a number, a chart and the reason behind the change — in Uzbek, Russian or English. Now in pilot.">
+    <meta name="theme-color" content="#0a0b0b">
+    <script>document.documentElement.className = 'js';</script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css?v=2">
     <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+    <script src="script.js?v=2" defer></script>
 </head>
 <body>
-    <!-- Navigation -->
-    <nav class="navbar">
-        <div class="nav-container">
-            <a href="#" class="nav-logo">
-                <img src="assets/logo.svg" alt="DATAMOU" class="logo-img">
-                <span class="logo-text">DATAMOU</span>
+    <header class="site-header">
+        <div class="wrap header-row">
+            <a href="#top" class="brand" aria-label="Datamou">
+                <svg class="brand-mark" viewBox="0 0 24 24" aria-hidden="true">
+                    <rect x="1" y="1" width="22" height="22" rx="6" fill="#0e6b4f"/>
+                    <rect x="6" y="12" width="3" height="6" rx="1" fill="#eef1ef"/>
+                    <rect x="10.5" y="7" width="3" height="11" rx="1" fill="#eef1ef"/>
+                    <rect x="15" y="10" width="3" height="8" rx="1" fill="#5ee3b2"/>
+                </svg>
+                <span>Datamou</span>
             </a>
-            <div class="nav-menu" id="navMenu">
-                <a href="#features" class="nav-link" data-i18n="nav.features">Features</a>
-                <a href="#how-it-works" class="nav-link" data-i18n="nav.howItWorks">How It Works</a>
-                <a href="#integrations" class="nav-link" data-i18n="nav.integrations">Integrations</a>
-                <a href="#pricing" class="nav-link" data-i18n="nav.pricing">Pricing</a>
-                <a href="#contact" class="nav-link" data-i18n="nav.contact">Contact</a>
-            </div>
-            <div class="nav-actions">
-                <!-- Language Switcher -->
-                <div class="language-switcher">
-                    <button class="lang-btn active" data-lang="en">EN</button>
-                    <button class="lang-btn" data-lang="uz">UZ</button>
-                    <button class="lang-btn" data-lang="ru">RU</button>
+            <nav class="site-nav" aria-label="Primary">
+                <a href="#story" data-i18n="nav.story">How it works</a>
+                <a href="#roles" data-i18n="nav.roles">Who it’s for</a>
+                <a href="#security" data-i18n="nav.security">Security</a>
+                <a href="#faq" data-i18n="nav.faq">FAQ</a>
+            </nav>
+            <div class="header-actions">
+                <div class="lang-switch" role="group" aria-label="Language">
+                    <button type="button" class="lang-btn" data-lang="en" aria-pressed="true">EN</button>
+                    <button type="button" class="lang-btn" data-lang="uz" aria-pressed="false">UZ</button>
+                    <button type="button" class="lang-btn" data-lang="ru" aria-pressed="false">RU</button>
                 </div>
-                <a href="#" class="btn-secondary" data-i18n="nav.login">Log In</a>
-                <a href="#" class="btn-primary" data-i18n="nav.trial">Start Free Trial</a>
-            </div>
-            <button class="mobile-menu-btn" id="mobileMenuBtn">
-                <span></span>
-                <span></span>
-                <span></span>
-            </button>
-        </div>
-    </nav>
-
-    <!-- Hero Section -->
-    <section class="hero">
-        <div class="hero-bg">
-            <div class="gradient-orb orb-1"></div>
-            <div class="gradient-orb orb-2"></div>
-            <div class="gradient-orb orb-3"></div>
-            <div class="grid-overlay"></div>
-        </div>
-        <div class="hero-container">
-            <div class="hero-content">
-                <div class="badge">
-                    <span class="badge-dot"></span>
-                    <span data-i18n="hero.badge">AI-Powered Analytics Platform</span>
-                </div>
-                <h1 class="hero-title">
-                    <span data-i18n="hero.titleLine1">Turn Your Data Into</span>
-                    <span class="gradient-text" data-i18n="hero.titleLine2">Actionable Stories</span>
-                </h1>
-                <p class="hero-subtitle" data-i18n="hero.subtitle">
-                    Ask questions in plain language. Get instant insights, beautiful visualizations,
-                    and clear recommendations. No SQL, no complexity, no data team required.
-                </p>
-                <div class="hero-cta">
-                    <a href="#" class="btn-primary btn-large">
-                        <span data-i18n="hero.cta">Get Started Free</span>
-                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                            <path d="M5 12h14M12 5l7 7-7 7"/>
-                        </svg>
-                    </a>
-                    <a href="#" class="btn-outline btn-large">
-                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                            <circle cx="12" cy="12" r="10"/>
-                            <polygon points="10 8 16 12 10 16 10 8" fill="currentColor"/>
-                        </svg>
-                        <span data-i18n="hero.demo">Watch Demo</span>
-                    </a>
-                </div>
-                <div class="hero-stats">
-                    <div class="stat">
-                        <span class="stat-number">5 min</span>
-                        <span class="stat-label" data-i18n="hero.stat1">Setup time</span>
-                    </div>
-                    <div class="stat-divider"></div>
-                    <div class="stat">
-                        <span class="stat-number">150+</span>
-                        <span class="stat-label" data-i18n="hero.stat2">Data integrations</span>
-                    </div>
-                    <div class="stat-divider"></div>
-                    <div class="stat">
-                        <span class="stat-number">10x</span>
-                        <span class="stat-label" data-i18n="hero.stat3">Faster insights</span>
-                    </div>
-                </div>
-            </div>
-            <div class="hero-visual">
-                <div class="dashboard-preview">
-                    <div class="preview-header">
-                        <div class="preview-dots">
-                            <span></span><span></span><span></span>
-                        </div>
-                        <span class="preview-title">DATAMOU Dashboard</span>
-                    </div>
-                    <div class="preview-content">
-                        <div class="chat-interface" id="chatDemo">
-                            <!-- Animated chat will be inserted here by JS -->
-                        </div>
-                    </div>
-                </div>
+                <a href="https://t.me/jasurbeksharofiddinov" class="btn btn-primary btn-small header-cta" target="_blank" rel="noopener" data-i18n="nav.demo">Request a demo</a>
             </div>
         </div>
-    </section>
+    </header>
 
-    <!-- Problem Section - Redesigned -->
-    <section class="problem-section">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-tag" data-i18n="problem.tag">The Challenge</span>
-                <h2><span data-i18n="problem.title1">Your Data Is Powerful.</span> <br><span class="gradient-text" data-i18n="problem.title2">But It's Trapped.</span></h2>
-                <p data-i18n="problem.subtitle">SMEs have valuable data scattered across platforms. Unlocking insights shouldn't require a data scientist or expensive tools.</p>
-            </div>
-
-            <!-- Visual Problem Flow -->
-            <div class="problem-visual">
-                <div class="problem-flow">
-                    <!-- Current State -->
-                    <div class="problem-state current">
-                        <div class="state-label" data-i18n="problem.now">NOW</div>
-                        <div class="state-icon chaos">
-                            <svg viewBox="0 0 100 100">
-                                <circle cx="20" cy="30" r="8" fill="var(--accent-purple)" opacity="0.7"/>
-                                <circle cx="50" cy="20" r="6" fill="var(--accent-cyan)" opacity="0.7"/>
-                                <circle cx="80" cy="35" r="7" fill="var(--accent-magenta)" opacity="0.7"/>
-                                <circle cx="30" cy="70" r="9" fill="var(--accent-blue)" opacity="0.7"/>
-                                <circle cx="70" cy="75" r="5" fill="var(--accent-teal)" opacity="0.7"/>
-                                <circle cx="55" cy="55" r="10" fill="var(--accent-purple)" opacity="0.5"/>
-                                <!-- Confusion lines -->
-                                <path d="M20 30 Q35 50 50 20" stroke="rgba(255,255,255,0.2)" stroke-width="1" fill="none" stroke-dasharray="3,3"/>
-                                <path d="M50 20 Q70 40 80 35" stroke="rgba(255,255,255,0.2)" stroke-width="1" fill="none" stroke-dasharray="3,3"/>
-                                <path d="M30 70 Q50 60 70 75" stroke="rgba(255,255,255,0.2)" stroke-width="1" fill="none" stroke-dasharray="3,3"/>
-                            </svg>
-                        </div>
-                        <h3 data-i18n="problem.nowTitle">Scattered & Confusing</h3>
-                        <p data-i18n="problem.nowDesc">Data in 5+ tools, hours wasted, decisions delayed</p>
-                    </div>
-
-                    <!-- Arrow -->
-                    <div class="problem-arrow">
-                        <div class="arrow-line"></div>
-                        <div class="arrow-label">
-                            <img src="assets/logo.svg" alt="DATAMOU" class="arrow-logo">
-                        </div>
-                        <div class="arrow-head">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="url(#arrowGradient)" stroke-width="2">
-                                <defs>
-                                    <linearGradient id="arrowGradient" x1="0%" y1="0%" x2="100%" y2="0%">
-                                        <stop offset="0%" style="stop-color:#00d4ff"/>
-                                        <stop offset="100%" style="stop-color:#7c3aed"/>
-                                    </linearGradient>
-                                </defs>
-                                <path d="M5 12h14M12 5l7 7-7 7"/>
-                            </svg>
-                        </div>
-                    </div>
-
-                    <!-- Future State -->
-                    <div class="problem-state future">
-                        <div class="state-label" data-i18n="problem.with">WITH DATAMOU</div>
-                        <div class="state-icon clarity">
-                            <svg viewBox="0 0 100 100">
-                                <!-- Central organized dashboard -->
-                                <rect x="15" y="15" width="70" height="70" rx="8" fill="rgba(0,212,255,0.1)" stroke="var(--accent-cyan)" stroke-width="2"/>
-                                <rect x="20" y="22" width="25" height="18" rx="3" fill="var(--accent-purple)" opacity="0.8"/>
-                                <rect x="50" y="22" width="30" height="18" rx="3" fill="var(--accent-cyan)" opacity="0.8"/>
-                                <rect x="20" y="45" width="60" height="12" rx="3" fill="var(--accent-teal)" opacity="0.6"/>
-                                <rect x="20" y="62" width="20" height="18" rx="3" fill="var(--accent-magenta)" opacity="0.7"/>
-                                <rect x="45" y="62" width="35" height="18" rx="3" fill="var(--accent-blue)" opacity="0.7"/>
-                            </svg>
-                        </div>
-                        <h3 data-i18n="problem.withTitle">Clear & Actionable</h3>
-                        <p data-i18n="problem.withDesc">One platform, instant answers, confident decisions</p>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Pain Points - Enhanced with more detail -->
-            <div class="pain-points">
-                <div class="pain-point">
-                    <div class="pain-icon-wrap">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                            <rect x="2" y="3" width="20" height="14" rx="2" ry="2"/>
-                            <line x1="8" y1="21" x2="16" y2="21"/>
-                            <line x1="12" y1="17" x2="12" y2="21"/>
-                        </svg>
-                    </div>
-                    <div class="pain-content">
-                        <h4 data-i18n="problem.pain1Title">Technical Barriers</h4>
-                        <p data-i18n="problem.pain1Desc">SQL and BI tools require expertise. Only 25% of your team can access insights, leaving managers dependent on IT for every report request.</p>
-                        <span class="pain-stat" data-i18n="problem.pain1Stat">Average wait time: 3-5 days per report</span>
-                    </div>
-                </div>
-                <div class="pain-point">
-                    <div class="pain-icon-wrap">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                            <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/>
-                            <polyline points="3.27 6.96 12 12.01 20.73 6.96"/>
-                            <line x1="12" y1="22.08" x2="12" y2="12"/>
-                        </svg>
-                    </div>
-                    <div class="pain-content">
-                        <h4 data-i18n="problem.pain2Title">Scattered Data Sources</h4>
-                        <p data-i18n="problem.pain2Desc">Google Analytics, CRM, spreadsheets, accounting software - your valuable data lives in 5-10 disconnected tools with no unified view.</p>
-                        <span class="pain-stat" data-i18n="problem.pain2Stat">SMEs use 7+ different data sources on average</span>
-                    </div>
-                </div>
-                <div class="pain-point">
-                    <div class="pain-icon-wrap">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                            <circle cx="12" cy="12" r="10"/>
-                            <polyline points="12 6 12 12 16 14"/>
-                        </svg>
-                    </div>
-                    <div class="pain-content">
-                        <h4 data-i18n="problem.pain3Title">Hours Lost Weekly</h4>
-                        <p data-i18n="problem.pain3Desc">Manual data collection, Excel formatting, copy-pasting between tools. Your team wastes 8-15 hours per week on tasks that could be automated.</p>
-                        <span class="pain-stat" data-i18n="problem.pain3Stat">$2,400+ wasted monthly in employee time</span>
-                    </div>
-                </div>
-                <div class="pain-point">
-                    <div class="pain-icon-wrap">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                            <path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/>
-                            <line x1="12" y1="9" x2="12" y2="13"/>
-                            <line x1="12" y1="17" x2="12.01" y2="17"/>
-                        </svg>
-                    </div>
-                    <div class="pain-content">
-                        <h4 data-i18n="problem.pain4Title">Delayed Decisions</h4>
-                        <p data-i18n="problem.pain4Desc">By the time you get the data you need, the opportunity has passed. Competitors with faster insights capture market share while you wait for reports.</p>
-                        <span class="pain-stat" data-i18n="problem.pain4Stat">68% of business decisions are made without data</span>
-                    </div>
-                </div>
-                <div class="pain-point">
-                    <div class="pain-icon-wrap">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                            <circle cx="12" cy="12" r="10"/>
-                            <path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/>
-                            <line x1="12" y1="17" x2="12.01" y2="17"/>
-                        </svg>
-                    </div>
-                    <div class="pain-content">
-                        <h4 data-i18n="problem.pain5Title">No "So What?" Answers</h4>
-                        <p data-i18n="problem.pain5Desc">Charts show numbers, but what do they mean for your business? Traditional BI tools lack context and actionable recommendations.</p>
-                        <span class="pain-stat" data-i18n="problem.pain5Stat">Only 12% of data visualizations lead to action</span>
-                    </div>
-                </div>
-                <div class="pain-point">
-                    <div class="pain-icon-wrap">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                            <line x1="12" y1="1" x2="12" y2="23"/>
-                            <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>
-                        </svg>
-                    </div>
-                    <div class="pain-content">
-                        <h4 data-i18n="problem.pain6Title">Expensive BI Solutions</h4>
-                        <p data-i18n="problem.pain6Desc">Enterprise analytics platforms cost $500-2000/month and require dedicated analysts. SMEs are priced out of data-driven decision making.</p>
-                        <span class="pain-stat" data-i18n="problem.pain6Stat">DATAMOU: 90% cheaper than traditional BI</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Features Section -->
-    <section class="features-section" id="features">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-tag" data-i18n="features.tag">Features</span>
-                <h2><span data-i18n="features.title1">Everything You Need to</span> <br><span class="gradient-text" data-i18n="features.title2">Understand Your Data</span></h2>
-                <p data-i18n="features.subtitle">Powerful features designed for business owners, not data scientists.</p>
-            </div>
-            <div class="features-grid">
-                <div class="feature-card featured">
-                    <div class="feature-icon-large">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-                            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
-                        </svg>
-                    </div>
-                    <span class="feature-tag" data-i18n="features.coreFeature">Core Feature</span>
-                    <h3 data-i18n="features.conversationalTitle">Conversational Analytics</h3>
-                    <p data-i18n="features.conversationalDesc">Ask questions in plain language. "What were my sales last week?" "Why did traffic drop?" Get instant, accurate answers with beautiful visualizations.</p>
-                    <ul class="feature-list">
-                        <li>
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
-                            <span data-i18n="features.conversationalItem1">Natural language queries</span>
-                        </li>
-                        <li>
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
-                            <span data-i18n="features.conversationalItem2">Follow-up questions support</span>
-                        </li>
-                        <li>
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
-                            <span data-i18n="features.conversationalItem3">Multi-language support</span>
-                        </li>
-                    </ul>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                            <path d="M18 20V10M12 20V4M6 20v-6"/>
-                        </svg>
-                    </div>
-                    <h3 data-i18n="features.visualTitle">Auto Visualizations</h3>
-                    <p data-i18n="features.visualDesc">AI automatically selects the best chart type for your data. Beautiful, insightful, and export-ready.</p>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                            <path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"/>
-                            <polyline points="14 2 14 8 20 8"/>
-                            <line x1="16" y1="13" x2="8" y2="13"/>
-                            <line x1="16" y1="17" x2="8" y2="17"/>
-                        </svg>
-                    </div>
-                    <h3 data-i18n="features.narrativeTitle">Narrative Reports</h3>
-                    <p data-i18n="features.narrativeDesc">Get story-driven reports that explain the 'why' behind your numbers. Perfect for stakeholder presentations.</p>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                            <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
-                            <polyline points="22 4 12 14.01 9 11.01"/>
-                        </svg>
-                    </div>
-                    <h3 data-i18n="features.proactiveTitle">Proactive Insights</h3>
-                    <p data-i18n="features.proactiveDesc">Don't wait to discover problems. Get automatic alerts when something unusual happens in your data.</p>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                            <circle cx="12" cy="12" r="3"/>
-                            <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/>
-                        </svg>
-                    </div>
-                    <h3 data-i18n="features.actionTitle">Action Recommendations</h3>
-                    <p data-i18n="features.actionDesc">Don't just know what happened—know what to do. Get AI-powered suggestions tailored to your business.</p>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                            <ellipse cx="12" cy="5" rx="9" ry="3"/>
-                            <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/>
-                            <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/>
-                        </svg>
-                    </div>
-                    <h3 data-i18n="features.integrationTitle">One-Click Integrations</h3>
-                    <p data-i18n="features.integrationDesc">Connect Google Analytics, Yandex Metrica, spreadsheets, and databases in seconds. No technical setup.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- How It Works -->
-    <section class="how-it-works" id="how-it-works">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-tag" data-i18n="howItWorks.tag">How It Works</span>
-                <h2><span data-i18n="howItWorks.title1">From Data to Decisions</span> <br><span class="gradient-text" data-i18n="howItWorks.title2">In Four Simple Steps</span></h2>
-            </div>
-            <div class="steps-container">
-                <div class="step">
-                    <div class="step-number">01</div>
-                    <div class="step-content">
-                        <h3 data-i18n="howItWorks.step1Title">Connect Your Data Sources</h3>
-                        <p data-i18n="howItWorks.step1Desc">One-click integrations with 150+ data sources. Connect Google Analytics, spreadsheets, databases, CRM systems, and more. Your data stays secure with enterprise-grade encryption.</p>
-                        <div class="step-visual">
-                            <div class="integration-logos">
-                                <div class="int-logo" title="Google Analytics">
-                                    <img src="https://www.gstatic.com/analytics-suite/header/suite/v2/ic_analytics.svg" alt="Google Analytics" />
-                                </div>
-                                <div class="int-logo" title="Google Sheets">
-                                    <img src="https://ssl.gstatic.com/docs/doclist/images/mediatype/icon_1_spreadsheet_x32.png" alt="Google Sheets" />
-                                </div>
-                                <div class="int-logo yandex" title="Yandex Metrica">Y</div>
-                                <div class="int-logo" title="PostgreSQL">
-                                    <img src="https://wiki.postgresql.org/images/a/a4/PostgreSQL_logo.3colors.svg" alt="PostgreSQL" />
-                                </div>
-                                <div class="int-logo more">+146</div>
+    <main id="top">
+        <!-- Hero -->
+        <section class="hero">
+            <div class="wrap">
+                <div class="hero-head">
+                    <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span><span data-i18n="hero.eyebrow">Analytics for businesses in Uzbekistan</span></p>
+                    <h1 data-i18n="hero.title">Ask your business a question. Get the answer, not a report.</h1>
+                    <div class="hero-sub">
+                        <p class="lead" data-i18n="hero.lead">Datamou turns sales, expenses and stock data into a number, a chart and the reason it changed — in Uzbek, Russian or English.</p>
+                        <div class="hero-actions">
+                            <div class="actions">
+                                <a href="https://t.me/jasurbeksharofiddinov" class="btn btn-primary" target="_blank" rel="noopener" data-i18n="hero.cta">Request a demo</a>
+                                <a href="#story" class="btn btn-ghost" data-i18n="hero.secondary">See how it finds the reason</a>
                             </div>
+                            <p class="fine" data-i18n="hero.note">Pilot stage · no public sign-up yet</p>
                         </div>
                     </div>
                 </div>
-                <div class="step-connector">
-                    <svg viewBox="0 0 24 100" fill="none" stroke="url(#gradient)" stroke-width="2">
-                        <defs>
-                            <linearGradient id="gradient" x1="0%" y1="0%" x2="0%" y2="100%">
-                                <stop offset="0%" style="stop-color:#00d4ff"/>
-                                <stop offset="100%" style="stop-color:#7c3aed"/>
-                            </linearGradient>
-                        </defs>
-                        <path d="M12 0 L12 100" stroke-dasharray="8 4"/>
-                    </svg>
-                </div>
-                <div class="step">
-                    <div class="step-number">02</div>
-                    <div class="step-content">
-                        <h3 data-i18n="howItWorks.step2Title">Ask Questions in Plain Language</h3>
-                        <p data-i18n="howItWorks.step2Desc">Type your questions naturally, just like asking a colleague. "What's my best traffic source?" "Why did sales drop?" AI understands context and provides follow-up insights.</p>
-                        <div class="step-visual">
-                            <div class="question-examples">
-                                <span class="q-chip" data-i18n="howItWorks.q1">"Why did bounce rate increase?"</span>
-                                <span class="q-chip" data-i18n="howItWorks.q2">"Top 5 customers by revenue"</span>
-                                <span class="q-chip" data-i18n="howItWorks.q3">"Compare Q3 vs Q4 sales"</span>
+
+                <div class="hero-stage">
+                    <figure class="scene" id="scene" data-scene="static">
+                        <img class="scene-static" src="assets/hero-static.svg" alt="" width="800" height="560">
+                        <span class="scene-tag" data-i18n="scene.tag" aria-hidden="true">Nov −14%</span>
+                        <figcaption class="scene-caption" data-i18n="scene.caption">Example: monthly revenue. Scattered data comes together into one clear chart.</figcaption>
+                    </figure>
+
+                    <div class="panel demo" id="demo" data-state="answered">
+                        <div class="panel-bar">
+                            <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                            <span class="panel-title">Datamou</span>
+                            <span class="badge" data-i18n="demo.label">Example</span>
+                        </div>
+                        <div class="demo-body">
+                            <p class="micro" data-i18n="demo.try">Pick a question</p>
+                            <div class="chips">
+                                <button type="button" class="chip" aria-pressed="true" lang="uz"><span class="chip-lang" aria-hidden="true">UZ</span>Nega bu oyda tushum kamaydi?</button>
+                                <button type="button" class="chip" aria-pressed="false" lang="ru"><span class="chip-lang" aria-hidden="true">RU</span>Как менялась выручка филиалов за полгода?</button>
+                                <button type="button" class="chip" aria-pressed="false" lang="en"><span class="chip-lang" aria-hidden="true">EN</span>What did we spend in November?</button>
+                                <button type="button" class="chip" aria-pressed="false" lang="uz"><span class="chip-lang" aria-hidden="true">UZ</span>Noyabrda qaysi toifa eng koʻp sotildi?</button>
                             </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="step-connector">
-                    <svg viewBox="0 0 24 100" fill="none" stroke="url(#gradient)" stroke-width="2">
-                        <path d="M12 0 L12 100" stroke-dasharray="8 4"/>
-                    </svg>
-                </div>
-                <div class="step">
-                    <div class="step-number">03</div>
-                    <div class="step-content">
-                        <h3 data-i18n="howItWorks.step3Title">Customize & Save Dashboards</h3>
-                        <p data-i18n="howItWorks.step3Desc">Build custom dashboards with your favorite insights. Drag and drop widgets, customize visualizations, and save them for daily automated updates delivered to your inbox.</p>
-                        <div class="step-visual">
-                            <div class="dashboard-preview-mini">
-                                <div class="dash-widget">
-                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                        <path d="M18 20V10M12 20V4M6 20v-6"/>
-                                    </svg>
-                                    <span data-i18n="howItWorks.salesChart">Sales Chart</span>
-                                </div>
-                                <div class="dash-widget">
-                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                        <circle cx="12" cy="12" r="10"/>
-                                        <path d="M12 2a15 15 0 0 1 0 20"/>
-                                    </svg>
-                                    <span data-i18n="howItWorks.trafficSource">Traffic</span>
-                                </div>
-                                <div class="dash-widget highlight">
-                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
-                                    </svg>
-                                    <span data-i18n="howItWorks.saved">Saved!</span>
+                            <div class="demo-thread" aria-live="polite">
+                                <div class="msg-user" lang="uz">Nega bu oyda tushum kamaydi?</div>
+                                <div class="msg-ai" lang="uz">
+                                    <p class="ai-lead">Noyabrda tushum <b>412 mln soʻm</b> — oktabrdan 67 mln soʻm (14%) kam.</p>
+                                    <div class="ai-chart"><p class="chart-caption">Oylik tushum, mln soʻm</p><!--chart:demo0--><svg class="chart" viewBox="0 0 360 200" role="img" aria-label="Oylik tushum, mln soʻm"><line class="axis" x1="0" y1="174" x2="360" y2="174"/><rect class="bar" x="17.6" y="45" width="34.8" height="129" rx="3" style="--i:0"/><text class="tick" x="35" y="192">Iyn</text><rect class="bar" x="75.6" y="40.8" width="34.8" height="133.2" rx="3" style="--i:1"/><text class="tick" x="93" y="192">Iyl</text><rect class="bar" x="133.6" y="43" width="34.8" height="131" rx="3" style="--i:2"/><text class="tick" x="151" y="192">Avg</text><rect class="bar" x="191.6" y="37.6" width="34.8" height="136.4" rx="3" style="--i:3"/><text class="tick" x="209" y="192">Sen</text><rect class="bar" x="249.6" y="38.2" width="34.8" height="135.8" rx="3" style="--i:4"/><text class="val" x="267" y="31.2">479</text><text class="tick" x="267" y="192">Okt</text><rect class="bar focus" x="307.6" y="57.2" width="34.8" height="116.8" rx="3" style="--i:5"/><text class="val focus" x="325" y="50.2">412</text><text class="tick focus" x="325" y="192">Noy</text></svg><!--/chart--></div>
+                                    <p class="ai-reason"><b>Sabab:</b> Chilonzorda eng koʻp sotiladigan smartfon 9–24-noyabr kunlari tugab qolgan.</p>
                                 </div>
                             </div>
                         </div>
+                        <div class="demo-input" aria-hidden="true">
+                            <span class="demo-input-text"></span><span class="demo-placeholder" data-i18n="demo.placeholder">Ask about your data…</span>
+                            <svg class="send" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                        </div>
                     </div>
                 </div>
-                <div class="step-connector">
-                    <svg viewBox="0 0 24 100" fill="none" stroke="url(#gradient)" stroke-width="2">
-                        <path d="M12 0 L12 100" stroke-dasharray="8 4"/>
-                    </svg>
+            </div>
+        </section>
+
+        <!-- 01 Problem -->
+        <section class="section" id="problem" aria-labelledby="problem-title">
+            <div class="wrap">
+                <div class="section-head">
+                    <p class="kicker" data-i18n="problem.kicker">01 — The problem</p>
+                    <div>
+                        <h2 id="problem-title" data-i18n="problem.title">Your numbers live in five places. The report arrives days later.</h2>
+                        <p class="section-text" data-i18n="problem.text">Sales sit in the cash register, costs in accounting, stock in Excel, payments at the bank and the context in someone’s Telegram. By the time it’s all merged, the moment to act has passed.</p>
+                    </div>
                 </div>
-                <div class="step">
-                    <div class="step-number">04</div>
-                    <div class="step-content">
-                        <h3 data-i18n="howItWorks.step4Title">Get Insights & Take Action</h3>
-                        <p data-i18n="howItWorks.step4Desc">Receive clear answers with beautiful visualizations, narrative explanations, and AI-powered recommendations. Export to PDF, share with your team, or schedule automated reports.</p>
-                        <div class="step-visual">
-                            <div class="insight-preview">
-                                <div class="insight-card-mini">
-                                    <span class="insight-trend up">+23%</span>
-                                    <span class="insight-label" data-i18n="howItWorks.revenueGrowth">Revenue Growth</span>
-                                </div>
-                                <div class="insight-card-mini">
-                                    <span class="insight-trend neutral">!</span>
-                                    <span class="insight-label" data-i18n="howItWorks.actionNeeded">Action Needed</span>
-                                </div>
-                                <div class="insight-card-mini">
-                                    <span class="insight-trend schedule">
-                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20">
-                                            <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/>
-                                            <line x1="16" y1="2" x2="16" y2="6"/>
-                                            <line x1="8" y1="2" x2="8" y2="6"/>
-                                            <line x1="3" y1="10" x2="21" y2="10"/>
-                                        </svg>
-                                    </span>
-                                    <span class="insight-label" data-i18n="howItWorks.dailyUpdates">Daily Updates</span>
-                                </div>
+
+                <div class="problem-visual">
+                    <div class="panel lane lane-today">
+                        <div class="lane-head">
+                            <span class="lane-label" data-i18n="problem.todayLabel">Today</span>
+                            <span class="lane-time lane-time-slow" data-i18n="problem.todayTime">days</span>
+                        </div>
+                        <ul class="tools">
+                            <li class="tool" style="--r:-3deg"><span class="tool-ico ico-pos" aria-hidden="true"></span><span data-i18n="problem.tool1">Cash register</span></li>
+                            <li class="tool" style="--r:2deg"><span class="tool-ico ico-book" aria-hidden="true"></span><span data-i18n="problem.tool2">Accounting</span></li>
+                            <li class="tool" style="--r:-1.5deg"><span class="tool-ico ico-sheet" aria-hidden="true"></span><span data-i18n="problem.tool3">Excel files</span></li>
+                            <li class="tool" style="--r:3deg"><span class="tool-ico ico-bank" aria-hidden="true"></span><span data-i18n="problem.tool4">Bank statements</span></li>
+                            <li class="tool" style="--r:-2.5deg"><span class="tool-ico ico-chat" aria-hidden="true"></span><span data-i18n="problem.tool5">Telegram chats</span></li>
+                        </ul>
+                        <ol class="flow">
+                            <li data-i18n="problem.step1">Ask the accountant</li>
+                            <li data-i18n="problem.step2">Collect exports</li>
+                            <li data-i18n="problem.step3">Merge in Excel</li>
+                            <li data-i18n="problem.step4">Check the numbers</li>
+                            <li data-i18n="problem.step5">Report</li>
+                        </ol>
+                    </div>
+                    <div class="panel lane lane-with">
+                        <div class="lane-head">
+                            <span class="lane-label" data-i18n="problem.withLabel">With Datamou</span>
+                            <span class="lane-time lane-time-fast" data-i18n="problem.withTime">one conversation</span>
+                        </div>
+                        <ol class="flow flow-short">
+                            <li data-i18n="problem.with1">Your question</li>
+                            <li class="is-answer" data-i18n="problem.with2">Answer, chart and reason</li>
+                        </ol>
+                        <div class="mini-answer" aria-hidden="true">
+                            <span class="mini-bar" style="--h:82%"></span><span class="mini-bar" style="--h:88%"></span><span class="mini-bar" style="--h:85%"></span><span class="mini-bar" style="--h:94%"></span><span class="mini-bar" style="--h:93%"></span><span class="mini-bar is-focus" style="--h:72%"></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 02 Why story -->
+        <section class="section story" id="story" aria-labelledby="story-title">
+            <div class="wrap">
+                <div class="section-head">
+                    <p class="kicker" data-i18n="story.kicker">02 — Finding the reason</p>
+                    <div>
+                        <h2 id="story-title" data-i18n="story.title">From “revenue fell” to the exact cause, in four questions.</h2>
+                        <p class="section-text" data-i18n="story.text">Example: an electronics retailer with four branches in Tashkent.</p>
+                    </div>
+                </div>
+
+                <div class="story-grid">
+                    <div class="story-sticky">
+                        <div class="panel story-panel" id="storyPanel" data-step="1">
+                            <div class="panel-bar">
+                                <span class="story-dots" aria-hidden="true"><span class="on"></span><span></span><span></span><span></span></span>
+                                <span class="story-count" aria-live="polite">Step 1 / 4</span>
+                                <span class="badge" data-i18n="demo.label">Example</span>
+                            </div>
+                            <div class="story-body">
+                                <div class="msg-user story-q">Why did revenue fall this month?</div>
+                                <p class="chart-caption">Revenue by month, mln soʻm</p>
+                                <div class="story-chart"><!--chart:story1--><svg class="chart" viewBox="0 0 360 200" role="img" aria-label="Revenue by month, mln soʻm"><line class="axis" x1="0" y1="174" x2="360" y2="174"/><rect class="bar" x="17.6" y="45" width="34.8" height="129" rx="3" style="--i:0"/><text class="tick" x="35" y="192">Jun</text><rect class="bar" x="75.6" y="40.8" width="34.8" height="133.2" rx="3" style="--i:1"/><text class="tick" x="93" y="192">Jul</text><rect class="bar" x="133.6" y="43" width="34.8" height="131" rx="3" style="--i:2"/><text class="tick" x="151" y="192">Aug</text><rect class="bar" x="191.6" y="37.6" width="34.8" height="136.4" rx="3" style="--i:3"/><text class="tick" x="209" y="192">Sep</text><rect class="bar" x="249.6" y="38.2" width="34.8" height="135.8" rx="3" style="--i:4"/><text class="val" x="267" y="31.2">479</text><text class="tick" x="267" y="192">Oct</text><rect class="bar focus" x="307.6" y="57.2" width="34.8" height="116.8" rx="3" style="--i:5"/><text class="val focus" x="325" y="50.2">412</text><text class="tick focus" x="325" y="192">Nov</text></svg><!--/chart--></div>
                             </div>
                         </div>
                     </div>
-                </div>
-            </div>
-        </div>
-    </section>
 
-    <!-- Integrations Section -->
-    <section class="integrations-section" id="integrations">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-tag" data-i18n="integrations.tag">Integrations</span>
-                <h2><span data-i18n="integrations.title1">Connect All Your</span> <span class="gradient-text" data-i18n="integrations.title2">Data Sources</span></h2>
-                <p data-i18n="integrations.subtitle">One platform for all your business data. No more switching between tools.</p>
-            </div>
-            <div class="integrations-grid">
-                <div class="integration-card">
-                    <div class="integration-logo ga-logo">
-                        <img src="https://www.gstatic.com/analytics-suite/header/suite/v2/ic_analytics.svg" alt="Google Analytics" />
-                    </div>
-                    <span>Google Analytics 4</span>
-                </div>
-                <div class="integration-card">
-                    <div class="integration-logo sheets-logo">
-                        <img src="https://ssl.gstatic.com/docs/doclist/images/mediatype/icon_1_spreadsheet_x32.png" alt="Google Sheets" />
-                    </div>
-                    <span>Google Sheets</span>
-                </div>
-                <div class="integration-card">
-                    <div class="integration-logo yandex">
-                        <svg viewBox="0 0 24 24" fill="currentColor">
-                            <path d="M2.04 12c0-5.523 4.476-10 10-10 5.522 0 10 4.477 10 10s-4.478 10-10 10c-5.524 0-10-4.477-10-10zm10-8c-4.418 0-8 3.582-8 8s3.582 8 8 8 8-3.582 8-8-3.582-8-8-8zm-.5 3h1.5v6l3.5 2.1-.75 1.23L11.54 14V7z"/>
-                        </svg>
-                    </div>
-                    <span>Yandex Metrica</span>
-                </div>
-                <div class="integration-card">
-                    <div class="integration-logo excel-logo">
-                        <svg viewBox="0 0 24 24" fill="currentColor">
-                            <path d="M21.17 3H7.83A1.83 1.83 0 0 0 6 4.83v.67H2.83A1.83 1.83 0 0 0 1 7.33v9.34A1.83 1.83 0 0 0 2.83 18.5H6v.67A1.83 1.83 0 0 0 7.83 21h13.34A1.83 1.83 0 0 0 23 19.17V4.83A1.83 1.83 0 0 0 21.17 3zM6 16.67H2.83a.17.17 0 0 1-.16-.17V7.33a.17.17 0 0 1 .16-.16H6v9.5zm8.5-6.17l-1.75 3.5-1.75-3.5H9.5l2.5 4.75L9.5 20h1.5l1.75-3.5L14.5 20h1.5l-2.5-4.75 2.5-4.75h-1.5zM21.17 19.17a.17.17 0 0 1-.17.16H7.83a.17.17 0 0 1-.16-.16v-.67h5.66v-1.67H7.67V15.17h5.66V13.5H7.67v-1.67h5.66V10.17H7.67V8.5h5.66V6.83H7.67v-.66h5.66V4.67H21a.17.17 0 0 1 .17.16v14.34z"/>
-                        </svg>
-                    </div>
-                    <span>Excel / CSV</span>
-                </div>
-                <div class="integration-card">
-                    <div class="integration-logo postgres-logo">
-                        <svg viewBox="0 0 24 24" fill="currentColor">
-                            <path d="M17.128 0a10.134 10.134 0 0 0-2.755.403l-.063.02a10.922 10.922 0 0 0-1.612.392l-.091.03a10.728 10.728 0 0 0-4.336 2.46l-.06.055a10.867 10.867 0 0 0-2.815 5.27l-.02.097c-.095.577-.149 1.183-.149 1.803 0 1.062.177 2.095.503 3.064l.018.059a10.806 10.806 0 0 0 2.764 4.206c.147.145.297.287.45.425l.033.029c.16.142.323.279.49.411l.03.024c.344.27.704.517 1.078.74l.048.028c.189.112.381.218.576.318l.053.027c.398.2.81.376 1.234.524l.064.022c.218.075.44.141.665.199l.054.013c.46.12.938.2 1.429.238l.044.003c.255.019.52.03.79.03.54 0 1.065-.046 1.575-.133l.058-.01a10.755 10.755 0 0 0 4.012-1.578l.057-.038a10.76 10.76 0 0 0 3.152-3.407l.037-.063a10.762 10.762 0 0 0 1.486-5.512c0-1.387-.266-2.716-.75-3.936l-.028-.073A10.755 10.755 0 0 0 17.128 0zm-.003 1.64c2.26 0 4.326.857 5.904 2.26a9.137 9.137 0 0 1 2.616 4.71c.167.705.257 1.44.257 2.196 0 2.48-.986 4.735-2.588 6.393a9.2 9.2 0 0 1-3.87 2.438 9.14 9.14 0 0 1-3.074.531c-.443 0-.876-.032-1.298-.094a9.13 9.13 0 0 1-2.96-.831 9.135 9.135 0 0 1-2.548-1.73 9.157 9.157 0 0 1-2.358-3.548 9.134 9.134 0 0 1-.427-2.746c0-.527.046-1.044.134-1.549a9.167 9.167 0 0 1 2.4-4.474 9.125 9.125 0 0 1 3.674-2.087A9.13 9.13 0 0 1 17.125 1.64z"/>
-                        </svg>
-                    </div>
-                    <span>PostgreSQL</span>
-                </div>
-                <div class="integration-card">
-                    <div class="integration-logo mysql-logo">
-                        <svg viewBox="0 0 24 24" fill="currentColor">
-                            <path d="M16.405 5.501c-.115 0-.193.014-.274.033v.013h.014c.054.104.146.18.214.273.054.107.1.214.154.32l.014-.015c.094-.066.14-.172.14-.333-.04-.047-.046-.094-.08-.14-.04-.067-.126-.1-.18-.153zM5.77 18.695h-.927a50.854 50.854 0 0 0-.27-4.41h-.008l-1.41 4.41H2.45l-1.4-4.41h-.01a72.892 72.892 0 0 0-.195 4.41H0c.055-1.966.192-3.81.41-5.53h1.15l1.335 4.064h.008l1.347-4.063h1.095c.242 2.015.384 3.86.428 5.53zm4.017-4.08c-.378 2.045-.876 3.533-1.492 4.46-.482.716-1.01 1.073-1.583 1.073-.153 0-.34-.046-.566-.138v-.494c.11.017.24.026.386.026.268 0 .483-.075.647-.222.197-.18.295-.382.295-.605 0-.155-.077-.47-.23-.944L6.23 14.615h.91l.727 2.36c.164.536.233.91.205 1.123.4-1.064.678-2.227.835-3.483zm12.325 4.08h-2.63v-5.53h.885v4.85h1.745zm-3.32.135l-1.016-.5c.09-.076.177-.158.255-.25.433-.506.648-1.258.648-2.253 0-1.83-.718-2.746-2.155-2.746-.704 0-1.254.232-1.65.697-.43.508-.646 1.256-.646 2.245 0 .972.19 1.686.574 2.14.35.41.877.615 1.583.615.264 0 .506-.033.725-.098l1.325.772.36-.622zM15.5 17.588c-.225-.36-.337-.94-.337-1.736 0-1.393.424-2.09 1.27-2.09.443 0 .77.167.977.5.224.362.336.936.336 1.723 0 1.404-.424 2.108-1.27 2.108-.445 0-.77-.167-.976-.5zm-1.658-5.508c0 .074.012.143.037.206l-.002.002c.024.06.055.112.094.155.038.045.083.08.136.106a.39.39 0 0 0 .17.04c.067 0 .13-.015.183-.045a.382.382 0 0 0 .136-.12.433.433 0 0 0 .074-.174.51.51 0 0 0 .012-.18.378.378 0 0 0-.046-.158.323.323 0 0 0-.103-.12.377.377 0 0 0-.148-.073.505.505 0 0 0-.18-.018.384.384 0 0 0-.18.05.32.32 0 0 0-.12.11.413.413 0 0 0-.063.16l.002.002a.461.461 0 0 0-.002.057z"/>
-                        </svg>
-                    </div>
-                    <span>MySQL</span>
-                </div>
-                <div class="integration-card">
-                    <div class="integration-logo slack-logo">
-                        <svg viewBox="0 0 24 24" fill="currentColor">
-                            <path d="M5.042 15.165a2.528 2.528 0 0 1-2.52 2.523A2.528 2.528 0 0 1 0 15.165a2.527 2.527 0 0 1 2.522-2.52h2.52v2.52zM6.313 15.165a2.527 2.527 0 0 1 2.521-2.52 2.527 2.527 0 0 1 2.521 2.52v6.313A2.528 2.528 0 0 1 8.834 24a2.528 2.528 0 0 1-2.521-2.522v-6.313zM8.834 5.042a2.528 2.528 0 0 1-2.521-2.52A2.528 2.528 0 0 1 8.834 0a2.528 2.528 0 0 1 2.521 2.522v2.52H8.834zM8.834 6.313a2.528 2.528 0 0 1 2.521 2.521 2.528 2.528 0 0 1-2.521 2.521H2.522A2.528 2.528 0 0 1 0 8.834a2.528 2.528 0 0 1 2.522-2.521h6.312zM18.956 8.834a2.528 2.528 0 0 1 2.522-2.521A2.528 2.528 0 0 1 24 8.834a2.528 2.528 0 0 1-2.522 2.521h-2.522V8.834zM17.688 8.834a2.528 2.528 0 0 1-2.523 2.521 2.527 2.527 0 0 1-2.52-2.521V2.522A2.527 2.527 0 0 1 15.165 0a2.528 2.528 0 0 1 2.523 2.522v6.312zM15.165 18.956a2.528 2.528 0 0 1 2.523 2.522A2.528 2.528 0 0 1 15.165 24a2.527 2.527 0 0 1-2.52-2.522v-2.522h2.52zM15.165 17.688a2.527 2.527 0 0 1-2.52-2.523 2.526 2.526 0 0 1 2.52-2.52h6.313A2.527 2.527 0 0 1 24 15.165a2.528 2.528 0 0 1-2.522 2.523h-6.313z"/>
-                        </svg>
-                    </div>
-                    <span>Slack</span>
-                </div>
-                <div class="integration-card">
-                    <div class="integration-logo hubspot-logo">
-                        <svg viewBox="0 0 24 24" fill="currentColor">
-                            <path d="M18.164 7.93V5.084a2.198 2.198 0 0 0 1.267-1.978v-.067A2.2 2.2 0 0 0 17.238.845h-.067a2.2 2.2 0 0 0-2.193 2.193v.067a2.196 2.196 0 0 0 1.252 1.973l.013.006v2.852a6.22 6.22 0 0 0-2.969 1.31l.012-.01-7.828-6.095A2.497 2.497 0 1 0 4.1 4.091l-.002.012 7.697 5.991a6.176 6.176 0 0 0-1.038 3.437c0 1.323.415 2.55 1.122 3.556l-.014-.021-2.283 2.283a2.035 2.035 0 0 0-.648-.11h-.001a2.098 2.098 0 1 0 2.098 2.098v-.001c0-.233-.039-.457-.11-.665l.005.016 2.248-2.248a6.212 6.212 0 0 0 3.878 1.345c3.434-.001 6.218-2.785 6.218-6.219a6.22 6.22 0 0 0-5.106-6.118l-.039-.007zm-1.0 9.086a3.048 3.048 0 1 1 0-6.097 3.048 3.048 0 0 1 0 6.097z"/>
-                        </svg>
-                    </div>
-                    <span>HubSpot</span>
-                </div>
-                <div class="integration-card">
-                    <div class="integration-logo salesforce-logo">
-                        <svg viewBox="0 0 24 24" fill="currentColor">
-                            <path d="M10.006 5.415a4.195 4.195 0 0 1 3.045-1.306c1.56 0 2.954.9 3.69 2.205.63-.3 1.35-.45 2.1-.45 2.85 0 5.159 2.34 5.159 5.22s-2.31 5.22-5.16 5.22c-.345 0-.69-.045-1.02-.105a3.9 3.9 0 0 1-3.39 1.98c-.54 0-1.065-.105-1.545-.315A4.47 4.47 0 0 1 8.58 20.1c-.24 0-.465-.015-.69-.06A3.594 3.594 0 0 1 4.5 21.9 3.66 3.66 0 0 1 .84 18.24c0-1.155.54-2.19 1.38-2.865a4.586 4.586 0 0 1-.345-1.74c0-2.55 2.07-4.62 4.62-4.62.69 0 1.35.15 1.95.42a4.18 4.18 0 0 1 1.561-4.02z"/>
-                        </svg>
-                    </div>
-                    <span>Salesforce</span>
-                </div>
-                <div class="integration-card">
-                    <div class="integration-logo stripe-logo">
-                        <svg viewBox="0 0 24 24" fill="currentColor">
-                            <path d="M13.976 9.15c-2.172-.806-3.356-1.426-3.356-2.409 0-.831.683-1.305 1.901-1.305 2.227 0 4.515.858 6.09 1.631l.89-5.494C18.252.975 15.697 0 12.165 0 9.667 0 7.589.654 6.104 1.872 4.56 3.147 3.757 4.992 3.757 7.218c0 4.039 2.467 5.76 6.476 7.219 2.585.92 3.445 1.574 3.445 2.583 0 .98-.84 1.545-2.354 1.545-1.875 0-4.965-.921-6.99-2.109l-.9 5.555C5.175 22.99 8.385 24 11.714 24c2.641 0 4.843-.624 6.328-1.813 1.664-1.305 2.525-3.236 2.525-5.732 0-4.128-2.524-5.851-6.591-7.305z"/>
-                        </svg>
-                    </div>
-                    <span>Stripe</span>
-                </div>
-                <div class="integration-card">
-                    <div class="integration-logo shopify-logo">
-                        <svg viewBox="0 0 24 24" fill="currentColor">
-                            <path d="M15.337 23.979l7.216-1.561s-2.604-17.613-2.625-17.756c-.022-.142-.153-.235-.274-.235-.12 0-2.391-.167-2.391-.167s-1.59-1.544-1.766-1.72c-.047-.046-.105-.067-.163-.076l-.926 21.515zM12.284 6.91s-.761-.398-1.693-.398c-1.37 0-1.443.858-1.443 1.074 0 1.178 3.072 1.63 3.072 4.388 0 2.173-1.378 3.571-3.235 3.571-2.232 0-3.37-1.386-3.37-1.386l.595-1.966s1.177.998 2.172.998c.652 0 .919-.512.919-.888 0-1.54-2.52-1.609-2.52-4.13 0-2.126 1.525-4.184 4.607-4.184 1.185 0 1.768.34 1.768.34l-.872 2.581zm-.593-5.394l-2.01.616c-.019-.07-.04-.155-.063-.247a15.57 15.57 0 0 0-.09-.347c-.28-1.004-.617-1.533-1.302-1.533-.017 0-.034.001-.051.002-.077-.088-.163-.186-.252-.186-.916 0-1.89 1.213-2.239 2.978a69.45 69.45 0 0 1-1.576.514c-.494.158-.51.174-.575.64-.05.362-1.336 10.305-1.336 10.305l10.054 1.748 2.016-.632s-2.564-7.272-2.576-7.863z"/>
-                        </svg>
-                    </div>
-                    <span>Shopify</span>
-                </div>
-                <div class="integration-card more-integrations">
-                    <span class="more-count">+140</span>
-                    <span data-i18n="integrations.more">More Integrations</span>
+                    <ol class="story-steps">
+                        <li class="story-step is-active">
+                            <span class="step-index">01</span>
+                            <h3 data-i18n="story.s1Title">Revenue fell 14%</h3>
+                            <p class="step-q" data-i18n="story.s1Q">Why did revenue fall this month?</p>
+                            <p data-i18n="story.s1Text">November: 412 mln soʻm, down 67 mln from October.</p>
+                        </li>
+                        <li class="story-step">
+                            <span class="step-index">02</span>
+                            <h3 data-i18n="story.s2Title">One branch explains most of it</h3>
+                            <p class="step-q" data-i18n="story.s2Q">Which branch?</p>
+                            <p data-i18n="story.s2Text">Chilonzor fell by 61 mln soʻm. The other three branches were almost flat.</p>
+                        </li>
+                        <li class="story-step">
+                            <span class="step-index">03</span>
+                            <h3 data-i18n="story.s3Title">One product category</h3>
+                            <p class="step-q" data-i18n="story.s3Q">Which products in Chilonzor?</p>
+                            <p data-i18n="story.s3Text">Smartphones fell by 48 mln soʻm. Laptops and appliances moved only a little.</p>
+                        </li>
+                        <li class="story-step">
+                            <span class="step-index">04</span>
+                            <h3 data-i18n="story.s4Title">The cause</h3>
+                            <p class="step-q" data-i18n="story.s4Q">What happened to smartphones?</p>
+                            <p data-i18n="story.s4Text">The best-selling model was out of stock at Chilonzor from 9 to 24 November. The other branches had it.</p>
+                        </li>
+                    </ol>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Pricing Section - Updated prices for SME value -->
-    <section class="pricing-section" id="pricing">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-tag" data-i18n="pricing.tag">Pricing</span>
-                <h2><span data-i18n="pricing.title1">Investment That</span> <span class="gradient-text" data-i18n="pricing.title2">Pays for Itself</span></h2>
-                <p data-i18n="pricing.subtitle">Transform how your business makes decisions. Start with a free trial.</p>
-            </div>
-            <div class="pricing-toggle">
-                <span class="toggle-label active" data-i18n="pricing.monthly">Monthly</span>
-                <button class="toggle-switch" id="pricingToggle">
-                    <span class="toggle-slider"></span>
-                </button>
-                <span class="toggle-label"><span data-i18n="pricing.yearly">Yearly</span> <span class="save-badge" data-i18n="pricing.save">Save 20%</span></span>
-            </div>
-            <div class="pricing-grid">
-                <div class="pricing-card">
-                    <div class="pricing-header">
-                        <h3 data-i18n="pricing.starterName">Starter</h3>
-                        <p class="pricing-desc" data-i18n="pricing.starterDesc">For small businesses getting started</p>
-                        <div class="price">
-                            <span class="currency">$</span>
-                            <span class="amount" data-monthly="49" data-yearly="39">49</span>
-                            <span class="period" data-i18n="pricing.perMonth">/month</span>
+        <!-- 03 Languages -->
+        <section class="section" id="languages" aria-labelledby="lang-title">
+            <div class="wrap">
+                <div class="section-head">
+                    <p class="kicker" data-i18n="lang.kicker">03 — Your language</p>
+                    <div>
+                        <h2 id="lang-title" data-i18n="lang.title">Ask in Uzbek, Russian or English. Get the same answer.</h2>
+                        <p class="section-text" data-i18n="lang.text">Your team asks in the language they think in. The numbers and the chart stay the same — only the words change.</p>
+                    </div>
+                </div>
+
+                <div class="panel lang-show" id="langShow" data-active="uz">
+                    <div class="panel-bar">
+                        <div class="ls-tabs" role="tablist" aria-label="Language">
+                            <button type="button" class="ls-tab" role="tab" data-variant="uz" aria-selected="true" lang="uz">Oʻzbekcha</button>
+                            <button type="button" class="ls-tab" role="tab" data-variant="ru" aria-selected="false" lang="ru">Русский</button>
+                            <button type="button" class="ls-tab" role="tab" data-variant="en" aria-selected="false" lang="en">English</button>
+                        </div>
+                        <span class="badge" data-i18n="demo.label">Example</span>
+                    </div>
+                    <div class="ls-body">
+                        <div class="ls-variants">
+                            <div class="ls-variant is-active" data-variant="uz" lang="uz">
+                                <div class="msg-user">Nega bu oyda tushum kamaydi?</div>
+                                <p class="ls-answer">Noyabrda tushum <b>412 mln soʻm</b> — oktabrdan 14% kam. <b>Sabab:</b> Chilonzorda eng koʻp sotiladigan smartfon 9–24-noyabr kunlari tugab qolgan.</p>
+                            </div>
+                            <div class="ls-variant" data-variant="ru" lang="ru">
+                                <div class="msg-user">Почему в этом месяце упала выручка?</div>
+                                <p class="ls-answer">В ноябре выручка <b>412 млн сум</b> — на 14% меньше, чем в октябре. <b>Причина:</b> в Чиланзаре с 9 по 24 ноября не было самой продаваемой модели смартфона.</p>
+                            </div>
+                            <div class="ls-variant" data-variant="en" lang="en">
+                                <div class="msg-user">Why did revenue fall this month?</div>
+                                <p class="ls-answer">November revenue was <b>412 mln soʻm</b>, 14% below October. <b>Reason:</b> Chilonzor ran out of its best-selling smartphone from 9 to 24 November.</p>
+                            </div>
+                        </div>
+                        <div class="ls-chart-wrap">
+                            <p class="chart-caption ls-caption">Oylik tushum, mln soʻm</p>
+                            <div class="ls-chart"><!--chart:lsuz--><svg class="chart" viewBox="0 0 360 200" role="img" aria-label="Oylik tushum, mln soʻm"><line class="axis" x1="0" y1="174" x2="360" y2="174"/><rect class="bar" x="17.6" y="45" width="34.8" height="129" rx="3" style="--i:0"/><text class="tick" x="35" y="192">Iyn</text><rect class="bar" x="75.6" y="40.8" width="34.8" height="133.2" rx="3" style="--i:1"/><text class="tick" x="93" y="192">Iyl</text><rect class="bar" x="133.6" y="43" width="34.8" height="131" rx="3" style="--i:2"/><text class="tick" x="151" y="192">Avg</text><rect class="bar" x="191.6" y="37.6" width="34.8" height="136.4" rx="3" style="--i:3"/><text class="tick" x="209" y="192">Sen</text><rect class="bar" x="249.6" y="38.2" width="34.8" height="135.8" rx="3" style="--i:4"/><text class="val" x="267" y="31.2">479</text><text class="tick" x="267" y="192">Okt</text><rect class="bar focus" x="307.6" y="57.2" width="34.8" height="116.8" rx="3" style="--i:5"/><text class="val focus" x="325" y="50.2">412</text><text class="tick focus" x="325" y="192">Noy</text></svg><!--/chart--></div>
                         </div>
                     </div>
-                    <ul class="pricing-features">
-                        <li>
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
-                            <span data-i18n="pricing.starterF1">3 data sources</span>
-                        </li>
-                        <li>
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
-                            <span data-i18n="pricing.starterF2">500 questions/month</span>
-                        </li>
-                        <li>
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
-                            <span data-i18n="pricing.starterF3">Basic visualizations</span>
-                        </li>
-                        <li>
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
-                            <span data-i18n="pricing.starterF4">Email support</span>
-                        </li>
-                    </ul>
-                    <a href="#" class="btn-outline btn-block" data-i18n="pricing.startTrial">Start Free Trial</a>
                 </div>
-                <div class="pricing-card popular">
-                    <div class="popular-badge" data-i18n="pricing.popular">Most Popular</div>
-                    <div class="pricing-header">
-                        <h3 data-i18n="pricing.growthName">Growth</h3>
-                        <p class="pricing-desc" data-i18n="pricing.growthDesc">For growing SMEs ready to scale</p>
-                        <div class="price">
-                            <span class="currency">$</span>
-                            <span class="amount" data-monthly="149" data-yearly="119">149</span>
-                            <span class="period" data-i18n="pricing.perMonth">/month</span>
+            </div>
+        </section>
+
+        <!-- 04 Roles -->
+        <section class="section" id="roles" aria-labelledby="roles-title">
+            <div class="wrap">
+                <div class="section-head">
+                    <p class="kicker" data-i18n="roles.kicker">04 — Who it’s for</p>
+                    <div>
+                        <h2 id="roles-title" data-i18n="roles.title">One tool for everyone who asks the questions.</h2>
+                    </div>
+                </div>
+
+                <div class="roles">
+                    <div class="role-tabs" role="tablist" aria-labelledby="roles-title">
+                        <button type="button" class="role-tab" role="tab" id="tab-owner" aria-controls="panel-owner" aria-selected="true" data-i18n="roles.owner">Owner</button>
+                        <button type="button" class="role-tab" role="tab" id="tab-finance" aria-controls="panel-finance" aria-selected="false" data-i18n="roles.finance">Finance</button>
+                        <button type="button" class="role-tab" role="tab" id="tab-sales" aria-controls="panel-sales" aria-selected="false" data-i18n="roles.sales">Sales</button>
+                    </div>
+
+                    <div class="role-panel" id="panel-owner" role="tabpanel" aria-labelledby="tab-owner" data-role="owner">
+                        <div class="role-copy">
+                            <h3 class="role-name" data-i18n="roles.owner">Owner</h3>
+                            <p class="role-text" data-i18n="roles.ownerText">See what changed and why, without waiting for anyone.</p>
+                            <p class="micro" data-i18n="roles.qLabel">Example questions</p>
+                            <ul class="role-qs">
+                                <li data-i18n="roles.ownerQ1">Why did revenue fall this month?</li>
+                                <li data-i18n="roles.ownerQ2">Which branch grew fastest over six months?</li>
+                            </ul>
+                        </div>
+                        <div class="panel role-visual">
+                            <p class="chart-caption" data-i18n="roles.c1">Revenue by branch, mln soʻm</p>
+                            <div class="role-chart"><!--chart:owner--><svg class="chart" viewBox="0 0 360 200" role="img" aria-label="Revenue by branch, mln soʻm"><line class="axis" x1="0" y1="174" x2="360" y2="174"/><path class="line" d="M12 49.3 L60 43.8 L108 52 L156 35.6 L204 38.4 L252 121.8" pathLength="1" style="--i:0"/><circle class="dot" cx="252" cy="121.8" r="2.5"/><text class="series" x="260" y="125.8">Chilonzor</text><path class="line focus" d="M12 120.4 L60 115 L108 109.5 L156 102.7 L204 87.6 L252 91.7" pathLength="1" style="--i:1"/><circle class="dot focus" cx="252" cy="91.7" r="3.5"/><text class="series focus" x="260" y="95.7">Yunusobod</text><path class="line" d="M12 125.9 L60 120.4 L108 125.9 L156 125.9 L204 135.5 L252 138.2" pathLength="1" style="--i:2"/><circle class="dot" cx="252" cy="138.2" r="2.5"/><text class="series" x="260" y="142.2">Sergeli</text><path class="line" d="M12 154.6 L60 150.5 L108 153.3 L156 150.5 L204 156 L252 157.4" pathLength="1" style="--i:3"/><circle class="dot" cx="252" cy="157.4" r="2.5"/><text class="series" x="260" y="161.4">Mirzo Ulugbek</text><text class="tick" x="12" y="192">Jun</text><text class="tick" x="60" y="192">Jul</text><text class="tick" x="108" y="192">Aug</text><text class="tick" x="156" y="192">Sep</text><text class="tick" x="204" y="192">Oct</text><text class="tick" x="252" y="192">Nov</text></svg><!--/chart--></div>
                         </div>
                     </div>
-                    <ul class="pricing-features">
-                        <li>
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
-                            <span data-i18n="pricing.growthF1">10 data sources</span>
-                        </li>
-                        <li>
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
-                            <span data-i18n="pricing.growthF2">Unlimited questions</span>
-                        </li>
-                        <li>
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
-                            <span data-i18n="pricing.growthF3">Automated weekly reports</span>
-                        </li>
-                        <li>
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
-                            <span data-i18n="pricing.growthF4">Custom dashboards</span>
-                        </li>
-                        <li>
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
-                            <span data-i18n="pricing.growthF5">Team sharing (5 users)</span>
-                        </li>
-                        <li>
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
-                            <span data-i18n="pricing.growthF6">Priority support</span>
-                        </li>
-                    </ul>
-                    <a href="#" class="btn-primary btn-block" data-i18n="pricing.startTrial">Start Free Trial</a>
-                </div>
-                <div class="pricing-card">
-                    <div class="pricing-header">
-                        <h3 data-i18n="pricing.proName">Professional</h3>
-                        <p class="pricing-desc" data-i18n="pricing.proDesc">For data-driven organizations</p>
-                        <div class="price">
-                            <span class="currency">$</span>
-                            <span class="amount" data-monthly="299" data-yearly="239">299</span>
-                            <span class="period" data-i18n="pricing.perMonth">/month</span>
+
+                    <div class="role-panel" id="panel-finance" role="tabpanel" aria-labelledby="tab-finance" data-role="finance">
+                        <div class="role-copy">
+                            <h3 class="role-name" data-i18n="roles.finance">Finance</h3>
+                            <p class="role-text" data-i18n="roles.financeText">Check costs the moment a question comes up.</p>
+                            <p class="micro" data-i18n="roles.qLabel">Example questions</p>
+                            <ul class="role-qs">
+                                <li data-i18n="roles.financeQ1">What were our expenses in November, by category?</li>
+                                <li data-i18n="roles.financeQ2">Which costs grew the most since October?</li>
+                            </ul>
+                        </div>
+                        <div class="panel role-visual">
+                            <p class="chart-caption" data-i18n="roles.c2">Expenses in November, mln soʻm</p>
+                            <div class="role-chart"><!--chart:finance--><svg class="chart" viewBox="0 0 360 154" role="img" aria-label="Expenses in November, mln soʻm"><text class="row-label" x="0" y="19">Payroll</text><rect class="hbar" x="124" y="8" width="192" height="16" rx="3" style="--i:0"/><text class="row-val" x="324" y="20">121</text><text class="row-label" x="0" y="49">Rent</text><rect class="hbar" x="124" y="38" width="98.4" height="16" rx="3" style="--i:1"/><text class="row-val" x="230.4" y="50">62</text><text class="row-label focus" x="0" y="79">Logistics</text><rect class="hbar focus" x="124" y="68" width="60.3" height="16" rx="3" style="--i:2"/><text class="row-val focus" x="192.3" y="80">38</text><text class="row-label" x="0" y="109">Marketing</text><rect class="hbar" x="124" y="98" width="38.1" height="16" rx="3" style="--i:3"/><text class="row-val" x="170.1" y="110">24</text><text class="row-label" x="0" y="139">Other</text><rect class="hbar" x="124" y="128" width="33.3" height="16" rx="3" style="--i:4"/><text class="row-val" x="165.3" y="140">21</text></svg><!--/chart--></div>
                         </div>
                     </div>
-                    <ul class="pricing-features">
-                        <li>
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
-                            <span data-i18n="pricing.proF1">25 data sources</span>
-                        </li>
-                        <li>
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
-                            <span data-i18n="pricing.proF2">Database connections</span>
-                        </li>
-                        <li>
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
-                            <span data-i18n="pricing.proF3">Custom report templates</span>
-                        </li>
-                        <li>
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
-                            <span data-i18n="pricing.proF4">API access</span>
-                        </li>
-                        <li>
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
-                            <span data-i18n="pricing.proF5">Team sharing (15 users)</span>
-                        </li>
-                        <li>
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
-                            <span data-i18n="pricing.proF6">Dedicated account manager</span>
-                        </li>
-                    </ul>
-                    <a href="#" class="btn-outline btn-block" data-i18n="pricing.startTrial">Start Free Trial</a>
-                </div>
-                <div class="pricing-card">
-                    <div class="pricing-header">
-                        <h3 data-i18n="pricing.enterpriseName">Enterprise</h3>
-                        <p class="pricing-desc" data-i18n="pricing.enterpriseDesc">For large organizations</p>
-                        <div class="price">
-                            <span class="currency"></span>
-                            <span class="amount" data-i18n="pricing.custom">Custom</span>
-                            <span class="period"></span>
+
+                    <div class="role-panel" id="panel-sales" role="tabpanel" aria-labelledby="tab-sales" data-role="sales">
+                        <div class="role-copy">
+                            <h3 class="role-name" data-i18n="roles.sales">Sales</h3>
+                            <p class="role-text" data-i18n="roles.salesText">Know which products and branches need attention this week.</p>
+                            <p class="micro" data-i18n="roles.qLabel">Example questions</p>
+                            <ul class="role-qs">
+                                <li data-i18n="roles.salesQ1">Which category sold the most in November?</li>
+                                <li data-i18n="roles.salesQ2">Which branch sold fewer smartphones than last month?</li>
+                            </ul>
+                        </div>
+                        <div class="panel role-visual">
+                            <p class="chart-caption" data-i18n="roles.c3">Revenue by category in November, mln soʻm</p>
+                            <div class="role-chart"><!--chart:sales--><svg class="chart" viewBox="0 0 360 124" role="img" aria-label="Revenue by category in November, mln soʻm"><text class="row-label focus" x="0" y="19">Smartphones</text><rect class="hbar focus" x="124" y="8" width="192" height="16" rx="3" style="--i:0"/><text class="row-val focus" x="324" y="20">168</text><text class="row-label" x="0" y="49">Laptops</text><rect class="hbar" x="124" y="38" width="118.9" height="16" rx="3" style="--i:1"/><text class="row-val" x="250.9" y="50">104</text><text class="row-label" x="0" y="79">Appliances</text><rect class="hbar" x="124" y="68" width="98.3" height="16" rx="3" style="--i:2"/><text class="row-val" x="230.3" y="80">86</text><text class="row-label" x="0" y="109">Accessories</text><rect class="hbar" x="124" y="98" width="61.7" height="16" rx="3" style="--i:3"/><text class="row-val" x="193.7" y="110">54</text></svg><!--/chart--></div>
                         </div>
                     </div>
-                    <ul class="pricing-features">
-                        <li>
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
-                            <span data-i18n="pricing.enterpriseF1">Unlimited data sources</span>
-                        </li>
-                        <li>
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
-                            <span data-i18n="pricing.enterpriseF2">White-label reports</span>
-                        </li>
-                        <li>
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
-                            <span data-i18n="pricing.enterpriseF3">Custom integrations</span>
-                        </li>
-                        <li>
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
-                            <span data-i18n="pricing.enterpriseF4">Unlimited team members</span>
-                        </li>
-                        <li>
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
-                            <span data-i18n="pricing.enterpriseF5">On-premise deployment</span>
-                        </li>
-                        <li>
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
-                            <span data-i18n="pricing.enterpriseF6">24/7 dedicated support</span>
-                        </li>
-                    </ul>
-                    <a href="#contact" class="btn-outline btn-block" data-i18n="pricing.contactSales">Contact Sales</a>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- CTA Section -->
-    <section class="cta-section">
-        <div class="cta-bg">
-            <div class="gradient-orb orb-4"></div>
-            <div class="gradient-orb orb-5"></div>
-        </div>
-        <div class="container">
-            <div class="cta-content">
-                <h2 data-i18n="cta.title">Ready to Unlock Your Data's Potential?</h2>
-                <p data-i18n="cta.subtitle">Join business owners who've stopped guessing and started knowing. Get your first insights in under 5 minutes.</p>
-                <div class="cta-actions">
-                    <a href="#" class="btn-primary btn-large">
-                        <span data-i18n="cta.button">Start Free Trial</span>
-                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                            <path d="M5 12h14M12 5l7 7-7 7"/>
-                        </svg>
-                    </a>
-                    <span class="cta-note" data-i18n="cta.note">No credit card required</span>
+        <!-- 05 Calculator -->
+        <section class="section" id="cost" aria-labelledby="calc-title">
+            <div class="wrap">
+                <div class="section-head">
+                    <p class="kicker" data-i18n="calc.kicker">05 — The cost of waiting</p>
+                    <div>
+                        <h2 id="calc-title" data-i18n="calc.title">What do reports cost you today?</h2>
+                        <p class="section-text" data-i18n="calc.text">Enter your own numbers. We only multiply them — no assumptions about savings.</p>
+                    </div>
                 </div>
-            </div>
-        </div>
-    </section>
 
-    <!-- Contact Section -->
-    <section class="contact-section" id="contact">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-tag" data-i18n="contact.tag">Contact Us</span>
-                <h2><span data-i18n="contact.title1">Let's Talk About</span> <span class="gradient-text" data-i18n="contact.title2">Your Data</span></h2>
-                <p data-i18n="contact.subtitle">Have questions? We'd love to hear from you. Reach out through any channel.</p>
+                <form class="panel calc" id="calc" novalidate>
+                    <div class="calc-inputs">
+                        <label class="field">
+                            <span data-i18n="calc.hours">Hours per week spent on reports</span>
+                            <input name="hours" type="number" inputmode="decimal" min="0" max="100" step="0.5" value="6">
+                        </label>
+                        <label class="field">
+                            <span data-i18n="calc.salary">Monthly salary of the person doing them, soʻm</span>
+                            <input name="salary" type="text" inputmode="numeric" autocomplete="off" value="8 000 000">
+                        </label>
+                        <label class="field">
+                            <span data-i18n="calc.week">Their working hours per week</span>
+                            <input name="week" type="number" inputmode="decimal" min="1" max="100" step="1" value="40">
+                        </label>
+                        <p class="fine" data-i18n="calc.example">Example values — replace them with yours.</p>
+                    </div>
+                    <div class="calc-result" aria-live="polite">
+                        <p class="micro" data-i18n="calc.result">Yearly cost of report work</p>
+                        <output class="calc-total">14 400 000 soʻm</output>
+                        <div class="calc-stats">
+                            <p><output class="calc-hours-year">312</output> <span data-i18n="calc.hoursYear">hours a year</span></p>
+                            <p><output class="calc-share">15%</output> <span data-i18n="calc.share">of their working time</span></p>
+                        </div>
+                        <div class="calc-bar" aria-hidden="true"><span style="width:15%"></span></div>
+                        <p class="fine" data-i18n="calc.formula">Calculation: salary × 12 × report hours ÷ working hours.</p>
+                    </div>
+                </form>
             </div>
-            <div class="contact-grid">
-                <div class="contact-card">
-                    <div class="contact-icon">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
-                        </svg>
-                    </div>
-                    <h3 data-i18n="contact.phoneTitle">Phone</h3>
-                    <a href="tel:+998999948959" class="contact-link">+998 99 994 89 59</a>
-                </div>
-                <div class="contact-card">
-                    <div class="contact-icon telegram">
-                        <svg viewBox="0 0 24 24" fill="currentColor">
-                            <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
-                        </svg>
-                    </div>
-                    <h3>Telegram</h3>
-                    <a href="https://t.me/jasurbeksharofiddinov" target="_blank" class="contact-link">@jasurbeksharofiddinov</a>
-                </div>
-                <div class="contact-card">
-                    <div class="contact-icon">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
-                            <polyline points="22,6 12,13 2,6"/>
-                        </svg>
-                    </div>
-                    <h3 data-i18n="contact.emailTitle">Email</h3>
-                    <a href="mailto:jasurbeksharofiddinov62@gmail.com" class="contact-link">jasurbeksharofiddinov62@gmail.com</a>
-                </div>
-            </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-grid">
-                <div class="footer-brand">
-                    <a href="#" class="footer-logo">
-                        <img src="assets/logo.svg" alt="AskData" class="logo-img">
-                        <span class="logo-text">ASKDATA</span>
-                    </a>
-                    <p data-i18n="footer.description">Turn your business data into actionable stories with AI-powered analytics.</p>
-                    <div class="social-links">
-                        <a href="https://t.me/jasurbeksharofiddinov" target="_blank" class="social-link" aria-label="Telegram">
-                            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>
-                        </a>
-                        <a href="#" class="social-link" aria-label="LinkedIn">
-                            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
-                        </a>
-                        <a href="mailto:jasurbeksharofiddinov62@gmail.com" class="social-link" aria-label="Email">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-                        </a>
+        <!-- 06 Sources -->
+        <section class="section" id="sources" aria-labelledby="sources-title">
+            <div class="wrap">
+                <div class="section-head">
+                    <p class="kicker" data-i18n="sources.kicker">06 — Data sources</p>
+                    <div>
+                        <h2 id="sources-title" data-i18n="sources.title">Start with the data you already have.</h2>
                     </div>
                 </div>
-                <div class="footer-links">
-                    <h4 data-i18n="footer.product">Product</h4>
-                    <ul>
-                        <li><a href="#features" data-i18n="nav.features">Features</a></li>
-                        <li><a href="#pricing" data-i18n="nav.pricing">Pricing</a></li>
-                        <li><a href="#" data-i18n="footer.integrations">Integrations</a></li>
-                        <li><a href="#" data-i18n="footer.changelog">Changelog</a></li>
-                    </ul>
+
+                <div class="sources">
+                    <div class="panel source">
+                        <span class="status status-on" data-i18n="sources.now">Available now</span>
+                        <div class="source-art" aria-hidden="true">
+                            <div class="sheet"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+                        </div>
+                        <h3>Excel / CSV</h3>
+                        <p data-i18n="sources.excelText">Upload .xlsx or .csv exports from any system — sales, costs, stock.</p>
+                    </div>
+                    <div class="panel source">
+                        <span class="status status-on" data-i18n="sources.now">Available now</span>
+                        <div class="source-art" aria-hidden="true">
+                            <svg class="db" viewBox="0 0 64 64"><ellipse cx="32" cy="14" rx="20" ry="7"/><path d="M12 14v36c0 3.9 9 7 20 7s20-3.1 20-7V14M12 26c0 3.9 9 7 20 7s20-3.1 20-7M12 38c0 3.9 9 7 20 7s20-3.1 20-7"/></svg>
+                        </div>
+                        <h3>PostgreSQL</h3>
+                        <p data-i18n="sources.pgText">Connect your database directly and ask across all its tables.</p>
+                    </div>
+                    <div class="panel source source-next">
+                        <h3 data-i18n="sources.nextTitle">What’s next</h3>
+                        <p data-i18n="sources.nextText">We add sources in the order pilot clients need them. Tell us what you use.</p>
+                        <ul class="next-list">
+                            <li><span data-i18n="sources.n1">Accounting</span><span class="status" data-i18n="sources.onRequest">On request</span></li>
+                            <li><span data-i18n="sources.n2">Cash register (POS)</span><span class="status" data-i18n="sources.onRequest">On request</span></li>
+                            <li><span data-i18n="sources.n3">CRM</span><span class="status" data-i18n="sources.onRequest">On request</span></li>
+                            <li><span data-i18n="sources.n4">Other databases</span><span class="status" data-i18n="sources.onRequest">On request</span></li>
+                        </ul>
+                    </div>
                 </div>
-                <div class="footer-links">
-                    <h4 data-i18n="footer.resources">Resources</h4>
-                    <ul>
-                        <li><a href="#" data-i18n="footer.documentation">Documentation</a></li>
-                        <li><a href="#" data-i18n="footer.blog">Blog</a></li>
-                        <li><a href="#" data-i18n="footer.helpCenter">Help Center</a></li>
-                        <li><a href="#" data-i18n="footer.api">API Reference</a></li>
-                    </ul>
+            </div>
+        </section>
+
+        <!-- 07 Security -->
+        <section class="section" id="security" aria-labelledby="security-title">
+            <div class="wrap">
+                <div class="section-head">
+                    <p class="kicker" data-i18n="security.kicker">07 — Security</p>
+                    <div>
+                        <h2 id="security-title" data-i18n="security.title">Your data can stay on your own server.</h2>
+                        <p class="section-text" data-i18n="security.text">For businesses that can’t send data outside, Datamou can run on a local server you control. In the demo we go through exactly where each part runs.</p>
+                    </div>
                 </div>
-                <div class="footer-links">
-                    <h4 data-i18n="footer.company">Company</h4>
-                    <ul>
-                        <li><a href="#" data-i18n="footer.about">About Us</a></li>
-                        <li><a href="#" data-i18n="footer.careers">Careers</a></li>
-                        <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
-                        <li><a href="#" data-i18n="footer.privacy">Privacy Policy</a></li>
+
+                <div class="security-grid">
+                    <div class="panel net">
+                        <span class="net-label" data-i18n="security.netLabel">Your network</span>
+                        <div class="net-flow">
+                            <div class="node">
+                                <svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="5" rx="7" ry="2.6"/><path d="M5 5v14c0 1.4 3.1 2.6 7 2.6s7-1.2 7-2.6V5M5 12c0 1.4 3.1 2.6 7 2.6s7-1.2 7-2.6"/></svg>
+                                <span data-i18n="security.dbLabel">Your database and files</span>
+                            </div>
+                            <span class="link" aria-hidden="true"></span>
+                            <div class="node node-main">
+                                <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="7" rx="1.5"/><rect x="3" y="13" width="18" height="7" rx="1.5"/><path d="M7 7.5h.01M7 16.5h.01"/></svg>
+                                <span data-i18n="security.serverLabel">Datamou on your server</span>
+                            </div>
+                            <span class="link" aria-hidden="true"></span>
+                            <div class="node">
+                                <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="1.5"/><path d="M8 21h8M12 17v4"/></svg>
+                                <span data-i18n="security.teamLabel">Your team’s browser</span>
+                            </div>
+                        </div>
+                    </div>
+                    <ul class="points">
+                        <li>
+                            <h3 data-i18n="security.p1Title">Local server option</h3>
+                            <p data-i18n="security.p1Text">Install Datamou on a server in your office or data centre.</p>
+                        </li>
+                        <li>
+                            <h3 data-i18n="security.p2Title">Read-only access</h3>
+                            <p data-i18n="security.p2Text">Connect PostgreSQL with a read-only user. Datamou needs to read your data, not change it.</p>
+                        </li>
+                        <li>
+                            <h3 data-i18n="security.p3Title">You choose what to share</h3>
+                            <p data-i18n="security.p3Text">Upload only the files you need, or grant access only to the tables you want to ask about.</p>
+                        </li>
                     </ul>
                 </div>
             </div>
-            <div class="footer-bottom">
-                <p>&copy; 2024 DATAMOU. <span data-i18n="footer.rights">All rights reserved.</span></p>
-                <div class="footer-legal">
-                    <a href="#" data-i18n="footer.terms">Terms of Service</a>
-                    <a href="#" data-i18n="footer.privacy">Privacy Policy</a>
-                    <a href="#" data-i18n="footer.cookies">Cookie Policy</a>
+        </section>
+
+        <!-- 08 Pilot -->
+        <section class="section" id="pilot" aria-labelledby="pilot-title">
+            <div class="wrap">
+                <div class="section-head">
+                    <p class="kicker" data-i18n="pilot.kicker">08 — The pilot</p>
+                    <div>
+                        <h2 id="pilot-title" data-i18n="pilot.title">From first call to first answers, in three steps.</h2>
+                    </div>
+                </div>
+                <ol class="timeline">
+                    <li>
+                        <span class="tl-node" aria-hidden="true">1</span>
+                        <h3 data-i18n="pilot.s1Title">Demo</h3>
+                        <p data-i18n="pilot.s1Text">We show Datamou on example data and listen to the questions you need answered.</p>
+                    </li>
+                    <li>
+                        <span class="tl-node" aria-hidden="true">2</span>
+                        <h3 data-i18n="pilot.s2Title">Connect</h3>
+                        <p data-i18n="pilot.s2Text">We connect your Excel files or PostgreSQL — in the cloud or on your own server.</p>
+                    </li>
+                    <li>
+                        <span class="tl-node tl-node-end" aria-hidden="true">3</span>
+                        <h3 data-i18n="pilot.s3Title">First answers</h3>
+                        <p data-i18n="pilot.s3Text">Your team asks real questions in their own language. We tune Datamou with your feedback.</p>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <!-- 09 FAQ -->
+        <section class="section" id="faq" aria-labelledby="faq-title">
+            <div class="wrap">
+                <div class="section-head">
+                    <p class="kicker" data-i18n="faq.kicker">09 — FAQ</p>
+                    <div>
+                        <h2 id="faq-title" data-i18n="faq.title">Questions and answers</h2>
+                    </div>
+                </div>
+                <dl class="faq">
+                    <div><dt data-i18n="faq.q1">Which languages does Datamou understand?</dt><dd data-i18n="faq.a1">Uzbek, Russian and English. Ask in one, and the answer comes back in the same language.</dd></div>
+                    <div><dt data-i18n="faq.q2">Do I need to know SQL or formulas?</dt><dd data-i18n="faq.a2">No. You type the question the way you would ask a colleague.</dd></div>
+                    <div><dt data-i18n="faq.q3">What data can I connect today?</dt><dd data-i18n="faq.a3">Excel and CSV files, and PostgreSQL databases. Tell us what else you use.</dd></div>
+                    <div><dt data-i18n="faq.q4">Where is my data stored?</dt><dd data-i18n="faq.a4">It depends on the setup you choose, including the option to run Datamou on your own server. We go through it in the demo.</dd></div>
+                    <div><dt data-i18n="faq.q5">How much does it cost?</dt><dd data-i18n="faq.a5">Pricing isn’t public yet. Ask us during the demo.</dd></div>
+                    <div><dt data-i18n="faq.q6">Can I sign up and try it myself?</dt><dd data-i18n="faq.a6">Not yet — there is no public sign-up during the pilot. Request a demo and we’ll show it to you.</dd></div>
+                </dl>
+            </div>
+        </section>
+
+        <!-- Closing CTA + contact -->
+        <section class="section cta" id="contact" aria-labelledby="cta-title">
+            <div class="wrap">
+                <div class="panel cta-panel">
+                    <div class="cta-copy">
+                        <h2 id="cta-title" data-i18n="cta.title">Stop guessing why the numbers moved.</h2>
+                        <p class="section-text" data-i18n="cta.text">Request a demo on Telegram. We’ll show you Datamou and talk through the questions your business needs answered.</p>
+                        <a href="https://t.me/jasurbeksharofiddinov" class="btn btn-primary btn-large" target="_blank" rel="noopener" data-i18n="cta.button">Request a demo on Telegram</a>
+                    </div>
+                    <dl class="contact-list">
+                        <div><dt>Telegram</dt><dd><a href="https://t.me/jasurbeksharofiddinov" target="_blank" rel="noopener">@jasurbeksharofiddinov</a></dd></div>
+                        <div><dt data-i18n="contact.phone">Phone</dt><dd><a href="tel:+998999948959">+998 99 994 89 59</a></dd></div>
+                        <div><dt data-i18n="contact.email">Email</dt><dd><a href="mailto:jasurbeksharofiddinov62@gmail.com">jasurbeksharofiddinov62@gmail.com</a></dd></div>
+                    </dl>
                 </div>
             </div>
+        </section>
+    </main>
+
+    <div class="dock" id="dock">
+        <a href="https://t.me/jasurbeksharofiddinov" class="btn btn-primary" target="_blank" rel="noopener" data-i18n="nav.demo">Request a demo</a>
+    </div>
+
+    <footer class="site-footer">
+        <div class="wrap footer-row">
+            <span>© 2026 Datamou. <span data-i18n="footer.rights">All rights reserved.</span></span>
+            <span data-i18n="footer.note">All figures on this page are examples.</span>
+            <span>datamou.uz</span>
         </div>
     </footer>
-
-    <script src="script.js"></script>
 </body>
 </html>
